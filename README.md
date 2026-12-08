@@ -10,8 +10,8 @@ Data Analyst / AI-ML / Technology Intern roles. The same pipeline retrains
 directly on Indian operations data (DGCA / airline AODB extracts) when
 available; the feature contract and evaluation design carry over unchanged.
 
-**Live demo:** https://flight-delay-predictor.vercel.app *(pending deploy)*
-**Code:** https://github.com/vivekghodekar001/flight-delay-predictor *(pending publish)*
+**Live demo:** https://flight-delay-predictor-rho.vercel.app
+**Code:** https://github.com/vivekghodekar001/flight-delay-predictor
 
 ## Results (held-out month, never seen in training)
 
