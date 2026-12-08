@@ -1,0 +1,50 @@
+{
+  "dataset": {
+    "source": "U.S. Bureau of Transportation Statistics (BTS), Reporting Carrier On-Time Performance",
+    "source_urls": {
+      "2025_5": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip",
+      "2025_6": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip"
+    },
+    "licence": "U.S. Government open data (public domain)",
+    "train_rows_raw": 605648,
+    "test_rows_raw": 611575,
+    "train_rows_used": 597574,
+    "test_rows_used": 599472,
+    "train_period": [
+      "2025-05-01",
+      "2025-05-31"
+    ],
+    "test_period": [
+      "2025-06-01",
+      "2025-06-30"
+    ],
+    "excluded": "cancelled and diverted flights, rows missing arrival delay or schedule fields"
+  },
+  "classification_delayed_over_15min": {
+    "test_positive_rate": 0.2826,
+    "model": {
+      "roc_auc": 0.6926,
+      "accuracy": 0.7186,
+      "precision": 0.5239,
+      "recall": 0.0466,
+      "f1": 0.0856,
+      "brier": 0.1875
+    },
+    "baseline_always_train_rate": {
+      "roc_auc": 0.5,
+      "accuracy": 0.7174,
+      "brier": 0.2049
+    }
+  },
+  "regression_arrival_delay_minutes": {
+    "model": {
+      "mae": 30.1,
+      "rmse": 66.16
+    },
+    "baseline_train_median": {
+      "median_minutes": -4.0,
+      "mae": 29.776,
+      "rmse": 69.828
+    }
+  }
+}
